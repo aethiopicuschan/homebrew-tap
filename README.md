@@ -27,7 +27,7 @@ brew install --cask aethiopicuschan/tap/<cask>
 <!-- CASKS:START -->
 | Cask | Description |
 | ---- | ----------- |
-| _None yet_ | |
+| [`purego-lint`](https://github.com/aethiopicuschan/purego-lint) | Check that a Go module is pure Go |
 <!-- CASKS:END -->
 
 To list the casks in this tap after tapping it:

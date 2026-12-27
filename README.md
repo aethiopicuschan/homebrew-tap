@@ -27,6 +27,7 @@ brew install --cask aethiopicuschan/tap/<cask>
 <!-- CASKS:START -->
 | Cask | Description |
 | ---- | ----------- |
+| [`goimportsruler`](https://github.com/aethiopicuschan/goimportsruler) | Defining and enforcing import rules in Go projects |
 | [`nocjk`](https://github.com/aethiopicuschan/nocjk) | A command-line tool to check CJK characters from text. |
 | [`purego-lint`](https://github.com/aethiopicuschan/purego-lint) | Check that a Go module is pure Go |
 <!-- CASKS:END -->
